@@ -43,7 +43,11 @@ Notez le taux d’erreur, le temps de reprise et le comportement de chaque méth
 | Feign | @EnableFeignClients | interface déclarative | faible, la plus lisible |
 | WebClient | builder @LoadBalanced, WebFlux | chaîne fluide + block() | moyenne |
 
-## Pistes d’analyse (à confirmer par vos mesures)
-- Avec 20 ms de délai côté voiture, des écarts faibles entre les trois clients sont probables.
-- Les clients HTTP sous-jacents et leurs pools de connexions diffèrent : à citer dans la comparaison.
-- Le discovery n’est pas traversé à chaque requête (liste d’instances en cache).
+## ScreenShots
+
+<img width="307" height="139" alt="image" src="https://github.com/user-attachments/assets/edb27fb8-e890-4a81-8aa8-c1628edf0c8b" />
+<img width="227" height="66" alt="image" src="https://github.com/user-attachments/assets/125029ff-5bf2-4da1-848d-25f93de3d559" />
+<img width="336" height="70" alt="image" src="https://github.com/user-attachments/assets/6d3ed51c-1e0a-4f07-8d77-1846fd890502" />
+
+
+
